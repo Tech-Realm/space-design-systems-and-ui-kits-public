@@ -1,0 +1,15 @@
+{
+ "fill": {
+  "sku": "D-400",
+  "name": "Gasket kit",
+  "qty": "3",
+  "reorder_at": "4",
+  "location": "Warehouse"
+ },
+ "title_field": "name",
+ "kpis_after": {
+  "items": "4",
+  "units": "48",
+  "low": "3"
+ }
+}

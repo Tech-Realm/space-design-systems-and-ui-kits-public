@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 6.34
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:30:32",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_a516646c10",
+        "secs": 22.71
+      },
+      {
+        "at": "2026-12-04T10:11:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_41dec1ac42",
+        "secs": 3.98
+      },
+      {
+        "at": "2026-12-04T17:56:24",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_fc8c8bb66f",
+        "secs": 4.44
+      },
+      {
+        "at": "2026-12-04T17:56:27",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_8b334be1e0",
+        "secs": 2.5
+      },
+      {
+        "at": "2026-12-04T17:56:30",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_c5d6e9c309",
+        "secs": 3.0
+      },
+      {
+        "at": "2026-12-04T18:08:06",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_344d309d51",
+        "secs": 3.36
+      },
+      {
+        "at": "2026-12-04T18:08:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_794de9abd0",
+        "secs": 2.34
+      },
+      {
+        "at": "2026-12-04T18:08:21",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_1b36ff2aed",
+        "secs": 12.41
+      },
+      {
+        "at": "2026-12-06T14:50:18",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "npx",
+        "run": "r_ea2cc80f32",
+        "secs": 2.33
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "npx",
+    "run": "r_ea2cc80f32",
+    "secs": 2.33,
+    "total": 2
+  }
+}

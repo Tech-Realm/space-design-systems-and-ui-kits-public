@@ -1,0 +1,32 @@
+name: "admin-dashboard-template"
+version: "1.0.0"
+category: "enterprise"
+summary: "Ship an admin dashboard (KPIs, orders table, add form, CSV export) as one accessible HTML file"
+needs: {"env": [], "tools": ["python3", "npx"]}
+tested_with: ["claude-opus-4"]
+license: "MIT"
+rights: "Our own spec, glue code and synthetic fixtures (TechRealm), MIT; upstream projects are referenced by repo + pinned version, not copied"
+status: "tested"
+public_candidate: true
+level: L2
+outcome_id: "ui-admin-dashboard"
+outcome: "Ship an admin dashboard (KPIs, orders table, add form, CSV export) as one accessible HTML file"
+inputs: "see spec/SPEC.md Steps; fixtures in outcome/fixtures"
+tools: "python3, npx"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verifies: "Playwright: 390/1280 px, no console errors, no sideways scroll, labelled inputs, add -> list -> (move) -> KPI values -> CSV export"
+evidence: "outcome/results.json (run r_da58a0ea8f, route static-html, 2026-12-04; 1 checks passed)"
+reliability: "1/1"
+cost: "measured: ~2.76s local compute per run, API $0 (free route static-html)"
+compatibility: "macOS 15 + Python 3.9+ (author machine); Linux expected, untested"
+upstream:
+  - {"repo": "shadcn-ui/ui", "license": "MIT", "version": "shadcn@4.24.0"}
+  - {"repo": "tremorlabs/tremor", "license": "Apache-2.0", "version": "main (copy-paste components)"}
+  - {"repo": "tailwindlabs/tailwindcss", "license": "MIT", "version": "v4.3.5"}
+routes:
+  - {"id": "static-html", "cost": "free", "run": "open code/index.html", "needs": {"tools": ["python3"]}, "note": "one file, no build; checked with Python Playwright"}
+  - {"id": "shadcn-next", "cost": "free", "needs": {"tools": ["npx"]}, "note": "port the same layout to Next.js + shadcn/ui components (see shadcn-tremor-setup)"}
+paid_required: false
+own_route: static-html
+authored_by: agent:content

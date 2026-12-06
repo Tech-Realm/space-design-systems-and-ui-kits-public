@@ -1,0 +1,5 @@
+checks:
+  - {"name": "tokens-build", "run": "mkdir -p outcome/out && python3 code/build_tokens.py outcome/fixtures/tokens.json outcome/out/tokens.css && grep -c -- '--primary:' outcome/out/tokens.css", "expect_regex": "TOKENS OK[\\s\\S]*2"}
+  - {"name": "low-contrast-fails", "run": "python3 code/build_tokens.py outcome/fixtures/bad-tokens.json outcome/out/bad.css", "expect_exit": 1, "expect_regex": "muted-foreground on background"}
+rubric:
+  - "The outcome works for a real user: Turn design tokens into shadcn/Tailwind CSS variables and block colour pairs under WCAG AA contrast"

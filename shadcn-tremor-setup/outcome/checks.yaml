@@ -1,0 +1,5 @@
+checks:
+  - {"name": "components-json", "run": "python3 -c \"import json;d=json.load(open('code/components.json'));assert d['tailwind']['cssVariables'] and d['aliases']['ui'];print('COMPONENTS OK')\"", "expect_stdout": "COMPONENTS OK"}
+  - {"name": "shadcn-cli-pinned", "run": "npx --yes shadcn@4.24.0 --help 2>&1 | head -5", "expect_regex": "(?i)usage|add|init", "timeout": 300, "network": true}
+rubric:
+  - "The outcome works for a real user: Set up a Next.js app with shadcn/ui components and Tremor charts, pinned versions, our tokens"

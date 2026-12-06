@@ -1,0 +1,38 @@
+{
+ "font": "ui-sans-serif, system-ui, sans-serif",
+ "radius": "0.6rem",
+ "pairs": [
+  [
+   "foreground",
+   "background"
+  ],
+  [
+   "primary-foreground",
+   "primary"
+  ],
+  [
+   "muted-foreground",
+   "background"
+  ]
+ ],
+ "colors": {
+  "light": {
+   "background": "0 0% 100%",
+   "foreground": "222 47% 11%",
+   "primary": "222 80% 45%",
+   "primary-foreground": "0 0% 100%",
+   "muted": "210 40% 96%",
+   "muted-foreground": "215 16% 75%",
+   "border": "214 32% 91%"
+  },
+  "dark": {
+   "background": "222 47% 7%",
+   "foreground": "210 40% 96%",
+   "primary": "217 91% 65%",
+   "primary-foreground": "222 47% 11%",
+   "muted": "217 30% 16%",
+   "muted-foreground": "215 20% 70%",
+   "border": "217 25% 22%"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "fill": {
+  "name": "Acme renewal",
+  "company": "Acme",
+  "value": "1000",
+  "stage": "Lead"
+ },
+ "title_field": "name",
+ "move_to": "Qualified",
+ "kpis_after": {
+  "pipeline": "$9,700",
+  "won": "1",
+  "deals": "4"
+ }
+}

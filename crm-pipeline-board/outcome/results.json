@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 1.65
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:30:05",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_59594c3dba",
+        "secs": 2.11
+      },
+      {
+        "at": "2026-12-04T10:11:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_71f35f7f41",
+        "secs": 2.3
+      },
+      {
+        "at": "2026-12-04T17:56:21",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_1e36145b8f",
+        "secs": 1.47
+      },
+      {
+        "at": "2026-12-04T17:56:22",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_7c714be5dc",
+        "secs": 1.5
+      },
+      {
+        "at": "2026-12-04T17:56:24",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_d04e54047e",
+        "secs": 1.82
+      },
+      {
+        "at": "2026-12-04T18:08:04",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_260d9bf0f9",
+        "secs": 1.67
+      },
+      {
+        "at": "2026-12-04T18:08:05",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_be611d8906",
+        "secs": 1.4
+      },
+      {
+        "at": "2026-12-04T18:08:06",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_33311e430e",
+        "secs": 1.57
+      },
+      {
+        "at": "2026-12-06T14:50:15",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "static-html",
+        "run": "r_437c0f312f",
+        "secs": 1.02
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "static-html",
+    "run": "r_437c0f312f",
+    "secs": 1.02,
+    "total": 1
+  }
+}

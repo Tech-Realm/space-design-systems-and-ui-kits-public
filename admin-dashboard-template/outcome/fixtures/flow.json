@@ -1,0 +1,14 @@
+{
+ "fill": {
+  "customer": "Globex",
+  "product": "Pro plan",
+  "amount": "55",
+  "status": "paid"
+ },
+ "title_field": "customer",
+ "kpis_after": {
+  "orders": "4",
+  "revenue": "$300",
+  "paid": "3"
+ }
+}

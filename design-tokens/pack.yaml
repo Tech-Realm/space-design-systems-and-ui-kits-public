@@ -1,0 +1,31 @@
+name: "design-tokens"
+version: "1.0.0"
+category: "enterprise"
+summary: "Turn design tokens into shadcn/Tailwind CSS variables and block colour pairs under WCAG AA contrast"
+needs: {"env": [], "tools": ["python3"]}
+tested_with: ["claude-opus-4"]
+license: "MIT"
+rights: "Our own spec, glue code and synthetic fixtures (TechRealm), MIT; upstream projects are referenced by repo + pinned version, not copied"
+status: "tested"
+public_candidate: true
+level: L2
+outcome_id: "ui-design-tokens"
+outcome: "Turn design tokens into shadcn/Tailwind CSS variables and block colour pairs under WCAG AA contrast"
+inputs: "see spec/SPEC.md Steps; fixtures in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verifies: "tokens-build; low-contrast-fails"
+evidence: "outcome/results.json (run r_a2edb41f23, route stdlib, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.25s local compute per run, API $0 (free route stdlib)"
+compatibility: "macOS 15 + Python 3.9+ (author machine); Linux expected, untested"
+upstream:
+  - {"repo": "shadcn-ui/ui", "license": "MIT", "version": "shadcn@4.24.0"}
+  - {"repo": "tremorlabs/tremor", "license": "Apache-2.0", "version": "main (copy-paste components)"}
+  - {"repo": "tailwindlabs/tailwindcss", "license": "MIT", "version": "v4.3.5"}
+routes:
+  - {"id": "stdlib", "cost": "free", "run": "python3 code/build_tokens.py tokens.json app/globals.css", "needs": {"tools": ["python3"]}}
+paid_required: false
+own_route: stdlib
+authored_by: agent:content

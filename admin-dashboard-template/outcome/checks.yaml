@@ -1,0 +1,4 @@
+checks:
+  - {"name": "ui-flow", "run": "python3 code/ui_check.py code/index.html outcome/fixtures/flow.json --shots outcome/out", "expect_stdout": "UI OK", "timeout": 180}
+rubric:
+  - "The outcome works for a real user: Ship an admin dashboard (KPIs, orders table, add form, CSV export) as one accessible HTML file"
